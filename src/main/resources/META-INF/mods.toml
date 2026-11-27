@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="elementalrunes"
+version="${file.jarVersion}"
+displayName="Elemental Runes"
+authors="Elemental Runes"
+description="""Книга стихий: рисуйте руны, чтобы создавать заклинания земли, огня, воды, ветра и молнии."""
+
+[[dependencies.elementalrunes]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.elementalrunes]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
